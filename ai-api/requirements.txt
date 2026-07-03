@@ -1,0 +1,14 @@
+fastapi==0.116.1
+uvicorn[standard]==0.35.0
+pydantic-settings==2.10.1
+qdrant-client==1.15.1
+fastembed==0.7.1
+httpx==0.28.1
+python-multipart==0.0.20
+pypdf==5.9.0
+python-docx==1.2.0
+psycopg[binary]==3.2.9
+passlib[bcrypt]==1.7.4
+bcrypt==3.2.2
+PyJWT==2.10.1
+redis==5.0.8

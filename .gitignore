@@ -1,0 +1,15 @@
+# Node
+ai-web/node_modules/
+ai-web/.next/
+
+# Python
+ai-api/.venv/
+ai-api/__pycache__/
+ai-api/**/*.pyc
+
+# Env
+ai-api/.env
+ai-web/.env
+
+# Misc
+.DS_Store
